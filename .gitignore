@@ -1,0 +1,109 @@
+# ==========================
+# Environment Variables
+# ==========================
+.env
+.env.*
+!.env.example
+
+# ==========================
+# Streamlit Secrets
+# ==========================
+frontend/.streamlit/secrets.toml
+.streamlit/secrets.toml
+
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+ats/
+
+# ==========================
+# Jupyter
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Generated Reports
+# ==========================
+reports/
+generated_reports/
+*.pdf
+
+# ==========================
+# Model Checkpoints
+# ==========================
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Ignore very large trained models
+backend/models/finetuned-bert/
+
+# ==========================
+# HuggingFace Cache
+# ==========================
+.cache/
+huggingface/
+.huggingface/
+
+# ==========================
+# Torch Cache
+# ==========================
+torch_cache/
+
+# ==========================
+# spaCy Models (if downloaded locally)
+# ==========================
+en_core_web_sm/
+en_core_web_md/
+en_core_web_lg/
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.temp
+
+# ==========================
+# Node
+# ==========================
+node_modules/
+
+# ==========================
+# Build
+# ==========================
+dist/
+build/
+
+# ==========================
+# Coverage
+# ==========================
+.coverage
+htmlcov/
+.pytest_cache/
